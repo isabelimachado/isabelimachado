@@ -7,7 +7,49 @@
 
 ## Ferramentas / linguagens que já utilizei:
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,jquery,arduino,py,cpp,react,mysql,firebase,figma,mint&perline=13" />
-  <img src="https://skill.sen-ui.com/icons/openedge-light.svg" width="48" height="48" alt="OpenEdge" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=js&size=40" width="40" height="40" alt="JavaScript">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=html&size=40" width="40" height="40" alt="HTML5">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=css&size=40" width="40" height="40" alt="CSS3">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=jquery&size=40" width="40" height="40" alt="jQuery">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=arduino&size=40" width="40" height="40" alt="Arduino">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=py&size=40" width="40" height="40" alt="Python">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=cpp&size=40" width="40" height="40" alt="C++">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=react&size=40" width="40" height="40" alt="React">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mysql&size=40" width="40" height="40" alt="MySQL">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=firebase&size=40" width="40" height="40" alt="Firebase">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=figma&size=40" width="40" height="40" alt="Figma">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mint&size=40" width="40" height="40" alt="Linux Mint">
+    </td>
+    <td align="center">
+      <img src="https://skill.sen-ui.com/icons/openedge-light.svg" width="40" height="40" alt="Progress OpenEdge">
+    </td>
+    <td></td>
+  </tr>
+</table>
