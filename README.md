@@ -9,11 +9,4 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,html,css,jquery,arduino,py,cpp,react,mysql,firebase,figma,mint" />
   </a>
-<img src="https://zvg.gallerycdn.vsassets.io/extensions/zvg/vscode-oeabl/0.2.3/1500993160425/Microsoft.VisualStudio.Services.Icons.Default"
-     width="45"
-     height="45"
-     style="
-       border-radius: 8px;
-       object-fit: cover;
-     ">
 </div>
