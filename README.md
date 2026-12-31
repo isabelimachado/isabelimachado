@@ -9,8 +9,8 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,html,css,jquery,arduino,py,cpp,react,mysql,firebase,figma,mint" />
     <img src="https://skill.sen-ui.com/icons/openedge-light.svg"
-        width="45" 
-        height="45"
+        width="35" 
+        height="35"
         style="
         border-radius: 8px;
         object-fit: cover;
