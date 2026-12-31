@@ -50,6 +50,9 @@
     <td align="center">
       <img src="https://skill.sen-ui.com/icons/openedge-light.svg" width="40" height="40" alt="Progress OpenEdge">
     </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=java&size=40" width="40" height="40" alt="Java">
+    </td>
     <td></td>
   </tr>
 </table>
