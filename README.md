@@ -53,6 +53,5 @@
     <td align="center">
       <img src="https://skillicons.dev/icons?i=java&size=40" width="40" height="40" alt="Java">
     </td>
-    <td></td>
   </tr>
 </table>
